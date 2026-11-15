@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Text?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="707.0" prefWidth="929.0" styleClass="panel-principal" stylesheets="@pantalla.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <TextField layoutX="268.0" layoutY="190.0" prefHeight="47.0" prefWidth="393.0" styleClass="campo-nombre" />
+      <Button layoutX="420.0" layoutY="265.0" mnemonicParsing="false" text="Lanzar Evento" />
+      <Text layoutX="213.0" layoutY="169.0" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="texto-instruccion" text="Escribe tu nombre y presiona el boton para mostrar la notificacion de evento" />
+   </children>
+</Pane>
