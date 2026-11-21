@@ -35,3 +35,22 @@ This project was created to practice and explore **event-oriented programming** 
 3. **Run teh Application:**
    ```bash
    ./mvnw spring-boot:run
+
+## Project Structure
+
+```text
+src/
+├── main/
+│   ├── java/com/example/practica/
+│   │   ├── eventos/           # Capa de datos (Repositorios)
+│   │   ├── presentacion/         # Capa de negocio (Servicios y Modelos)
+│   │   ├── servicio/    # Capa de presentación (JavaFX)
+│   │   └── PracticaApplication.java
+│   └── resources/
+│       └── application.porperties  # Configuración de la aplicación
+|       └── pantalla-botones.fxml # Vista de la pantalla de javaFX 
+└── test/
+    ├── java/                # Pruebas unitarias e integración
+    └── resources/
+        └── application-test.properties
+```
