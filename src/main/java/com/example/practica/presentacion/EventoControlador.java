@@ -25,19 +25,22 @@ public class EventoControlador {
     private void inicializarControladorVista(){
         eventoVista.inicializarControlador(this);
     }
+
+    public void muestraPantalla(){
+        System.out.println("Mostrando pantalla de incio");
+        eventoVista.mostrarPantallaPrincipal();
+    }
     
-    public void mensajeServicio(){
-        System.out.println("Usuario hizo click dentro de eventoVista");
-        servicioEvento.lanzarMensaje();
+    public void mensajeServicio(String mensaje){
+        System.out.println("Nombre de Usuario" + mensaje);
+        servicioEvento.lanzarMensaje(mensaje);
     }
 
     @EventListener
     public void mostrarMensajeEvento(NotificacionEvento evento) {
-        if (!eventoProcesado.compareAndSet(false, true)) {
-            return;
-        }
-
         System.out.println("Hola desde evento");
         System.out.println("Mensaje obtenido del evento lanzado: \n" + evento.getmensjaString());
+
+        eventoVista.mostrarMensaje(evento.getmensjaString());
     }
 }
